@@ -1,6 +1,6 @@
 {
   "source": "https://higgsfield.ai/",
-  "fetched_at": "2026-12-23T22:50:24.881Z",
+  "fetched_at": "2026-12-24T05:55:12.812Z",
   "verified_at": "2026-07-13T04:24:00.000Z",
   "mode": "fallback",
   "items": [
@@ -35,6 +35,6 @@
       "url": "https://higgsfield.ai/supercomputer/marketplace/skills/higgsfield-explainer"
     }
   ],
-  "generated_at": "2026-12-23T22:50:24.881Z",
+  "generated_at": "2026-12-24T05:55:12.812Z",
   "schedule": "every-6-hours"
 }
